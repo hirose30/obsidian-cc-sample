@@ -1,0 +1,39 @@
+# Obsidian
+# 設定フォルダ全体（各自で生成される）
+.obsidian/
+
+# Obsidianゴミ箱
+.trash/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# エディタ・IDE
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Node.js（スクリプト開発用）
+node_modules/
+npm-debug.log*
+
+# 一時ファイル
+*.tmp
+*.temp
+*.bak
+
+# 個人的なノート（公開リポジトリ用）
+# 必要に応じてコメントアウトを外して使用
+# private/
+# _private/
+# 99-personal/
